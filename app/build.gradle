@@ -1,0 +1,16 @@
+// «Клава-обход» — тест сенсора + клавиатура, обходящая мёртвые зоны экрана. Только framework API.
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'business.spacecode.obkhod'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'business.spacecode.obkhod'
+        minSdk 30
+        targetSdk 36
+        versionCode 10
+        versionName '1.6.0'
+    }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

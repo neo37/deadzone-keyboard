@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cracked-left / working-right keyboard: dead half dimmed, live keys in neon green -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#33FFFFFF" android:pathData="M30,34h20v40h-20z" />
+    <path android:strokeColor="#66FF5050" android:strokeWidth="2" android:pathData="M34,38l6,10l-4,8l8,14" />
+    <path android:strokeColor="#39FF14" android:strokeWidth="2.5" android:pathData="M56,36h8v8h-8z M68,36h8v8h-8z M56,48h8v8h-8z M68,48h8v8h-8z M56,60h20v8h-20z" />
+</vector>

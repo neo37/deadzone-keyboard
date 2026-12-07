@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://neo37.github.io/deadzone-keyboard/sitemap.xml
